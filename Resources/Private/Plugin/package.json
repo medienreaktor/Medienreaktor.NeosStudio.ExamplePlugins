@@ -16,14 +16,14 @@
   },
   "comment": "@medienreaktor/neos-studio provides the plugin API TYPES only (generated from the shell); at runtime it and react/react-dom are marked external in vite.config.ts and resolved from the shell's copy on window (see src/main.tsx). All build/type-time only. Keep react majors aligned with the host so types match.",
   "devDependencies": {
-    "@medienreaktor/neos-studio": "^2.2.0",
-    "@types/react": "^19.3.0",
+    "@medienreaktor/neos-studio": "^2.10.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "prettier": "^3.9.10",
+    "@vitejs/plugin-react": "^6.3.0",
+    "prettier": "^3.10.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.0"
   }
 }
